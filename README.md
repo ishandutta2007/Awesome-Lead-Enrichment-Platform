@@ -66,6 +66,7 @@ The B2B lead enrichment market contains enterprise database leaders as well as f
 | **[FullEnrich](https://fullenrich.com/)** | Multi-vendor waterfall enrichment engine for maximizing work email & mobile phone match rates. | **~$15M Valuation** (~$3M ARR) | $29 / month (Starter) | Free plan (50 enrichment credits upon signup) |
 | **[Dropcontact](https://www.dropcontact.com/)** | Algorithmic, GDPR-compliant B2B email finder and CRM auto-cleaning solution. | **~$12M Valuation** (~$2M ARR) | €24 / month (Starter) | Free trial (100 free enrichment credits) |
 | **[Datagma](https://datagma.com/)** | Web scraping & API-based B2B enrichment platform for contact & social data. | **~$5M Valuation** (~$1M ARR) | $39 / month (Discover) | Free plan (75 credits/month forever) |
+| **[Leadsets](https://www.leadsets.ai/)** | B2B people and company data for AI agents through a REST API and a remote MCP server, with people and company search, enrichment and work email verification. | Not disclosed | $29 / month (Solo) | Free plan (1,000 enrichments + 100 search records, no card) |
 
 ---
 
